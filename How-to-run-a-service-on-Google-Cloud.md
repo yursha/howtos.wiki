@@ -4,8 +4,11 @@
 # Choosing an environment
 Google Cloud offers 3 major options in terms of environment in increasing order of automation and abstraction:
 - Google Compute Engine
+- Google Container Engine
 - Google App Engine
 - Google Cloud Functions
+
+![Infrastructure Abstraction Levels](https://github.com/yursha/howtos/blob/master/img/infrastructure-abstractions.svg)
 
 ## Features of Compute Engine (IaaS)
 - Manage your own VM instances.
