@@ -11,3 +11,8 @@ Install node with:
 nvm install node
 nvm use node
 ```
+
+# Create a Node.js project
+```
+npm init
+```
