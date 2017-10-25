@@ -18,3 +18,7 @@ This article will only consider platforms which are open-source so that a web ap
 # Drupal
 
 # Jekyll
+
+# Ruby-on-rails
+- Backed by: community
+- Top contributors: David Heinemeier Hansson, Jeremy Daer and Pratik from BaseCamp, Aaron Patterson, Joshua Peek from GitHub, Ryuta Kamizono from Treasure Data (Fluentd) Rafael França from Shopify and freelancer Xavier Noria.  
