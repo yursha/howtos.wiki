@@ -18,6 +18,11 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 - Out-of-the-box support for Node.js, Java, Ruby, C#, Go, Python, and PHP.
 - Scales up automatically by adding more instances depending on traffic.
 - Scales down automatically (up to zero instances) depending on traffic.
+- Automatic load-balancing
+- Automatic health-checks
+- Automatic healing
+- Automatic OS updates.
+- SSH directly into your instances to deploy custom code, manage containers, or integrate App Engine into your DevOps process.
 - No need to create a configure VM instances.
 - Prices per 15 min (shuts down only in 15 minutes of inactivity)
 - Cold-starting introduces few seconds of latency or longer.
