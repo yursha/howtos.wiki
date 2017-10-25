@@ -6,3 +6,22 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 - Google Compute Engine
 - Google App Engine
 - Google Cloud Functions
+
+## Features of Compute Engine
+
+## Features of Container Engine
+- Focuses on Docker and Kubernetes
+
+## Features of App Engine
+- Automatically creates more instances to handle the increased traffic.
+- Scales down to zero instances if not requests are coming in.
+- No need to create a configure VM instances.
+- Prices per 15 min (shuts down only in 15 minutes of inactivity)
+- Cold-starting introduces few seconds of latency or longer.
+- No need to install, patch or configure any software, copy disks, etc.
+- Load and capacity management - automatically spinning up and shutting down instances as required.
+
+## Features of Cloud Functions
+- No instances running
+- Never starts from cold
+- Prices per 100 milliseconds
