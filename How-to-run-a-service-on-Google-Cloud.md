@@ -7,12 +7,12 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 - Google App Engine
 - Google Cloud Functions
 
-## Features of Compute Engine
+## Features of Compute Engine (IaaS)
 
-## Features of Container Engine
+## Features of Container Engine (CaaS)
 - Focuses on Docker and Kubernetes
 
-## Features of App Engine
+## Features of App Engine (PaaS)
 - Automatically creates more instances to handle the increased traffic.
 - Scales down to zero instances if not requests are coming in.
 - No need to create a configure VM instances.
