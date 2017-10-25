@@ -8,6 +8,8 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 - Google Cloud Functions
 
 ## Features of Compute Engine (IaaS)
+- Manage your own VM instances.
+- Have to deploy a Load Balancer for scalability.
 
 ## Features of Container Engine (CaaS)
 - Focuses on Docker and Kubernetes
@@ -20,6 +22,9 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 - Cold-starting introduces few seconds of latency or longer.
 - No need to install, patch or configure any software, copy disks, etc.
 - Load and capacity management - automatically spinning up and shutting down instances as required.
+- You are billed for the Instance-Hours, Transferred Data, Storage etc
+
+### App Engine Flexible Environment (Managed VM)
 
 ## Features of Cloud Functions
 - No instances running
