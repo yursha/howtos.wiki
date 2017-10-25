@@ -32,6 +32,11 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 - No need to install, patch or configure any software, copy disks, etc.
 - Load and capacity management - automatically spinning up and shutting down instances as required.
 - You are billed for the Instance-Hours, Transferred Data, Storage etc
+- Allow Docker Containers ???
+- Application Versioning. Easily host different versions of your app, easily create development, test, staging, and production environments.
+- Traffic Splitting. Route incoming requests to different app versions, A/B test and do incremental feature rollouts.
+- Application Security. Help safeguard your application by defining access rules with App Engine firewall and leverage managed SSL/TLS certificates* by default on your custom domain at no additional cost.
+- 
 
 ### App Engine Flexible Environment (Managed VM)
 
