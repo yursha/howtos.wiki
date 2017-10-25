@@ -16,8 +16,8 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 
 ## Features of App Engine (PaaS)
 - Out-of-the-box support for Node.js, Java, Ruby, C#, Go, Python, and PHP.
-- Automatically creates more instances to handle the increased traffic.
-- Scales down to zero instances if not requests are coming in.
+- Scales up automatically by adding more instances depending on traffic.
+- Scales down automatically (up to zero instances) depending on traffic.
 - No need to create a configure VM instances.
 - Prices per 15 min (shuts down only in 15 minutes of inactivity)
 - Cold-starting introduces few seconds of latency or longer.
