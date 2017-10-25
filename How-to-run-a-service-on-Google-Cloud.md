@@ -15,6 +15,7 @@ Google Cloud offers 3 major options in terms of environment in increasing order 
 - Focuses on Docker and Kubernetes
 
 ## Features of App Engine (PaaS)
+- Out-of-the-box support for Node.js, Java, Ruby, C#, Go, Python, and PHP.
 - Automatically creates more instances to handle the increased traffic.
 - Scales down to zero instances if not requests are coming in.
 - No need to create a configure VM instances.
