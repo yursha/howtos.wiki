@@ -1,0 +1,2 @@
+- Go to https://console.cloud.google.com
+- Create a VM instance in Compute Engine (I'm using GNU/Debian Linux 9 Stretch)
