@@ -8,7 +8,7 @@ Backed by: **Intel**, **Red Hat**, **Linaro**, **IBM**, **Samsung**, **SUSE**, *
 ## FreeBSD
 Backed by: **Netflix** (Warner Losh, Gleb Smirnoff), **Ararat River Consulting** (John Baldwin), **Mellanox** (Konstantin Belousov), **iXSystems** (Alexander Motin), **Google** (Xin Li), **NetApp** (Marius Strobl), **Dell** (Bryan Drewery)
 
-Rumors are that raw networking performance is higher in FreeBSD compared to Linux. Netflix uses FreeBSD on backends.
+Rumors are that raw networking performance is higher in FreeBSD compared to Linux. **Netflix** uses FreeBSD on backends.
 
 ## Clang
 ## GCC
