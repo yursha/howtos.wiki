@@ -2,7 +2,7 @@ This article will only consider platforms which are open-source so that a web ap
 
 # Node.js
 - Written with: JavaScript, C++, V8
-- Backed by: **IBM** (Ben Noordhuis) and individual contributors (Rich Trott). Former contributors (Ryan Dahl - founder, Isaac Schlueter - **NPM**, Fedor Indutny)
+- Backed by: **IBM** (Ben Noordhuis), **Paypal** (Fedor Indutny) and individual contributors (Rich Trott). Former contributors (Ryan Dahl - creator, Isaac Schlueter - **NPM**)
 - Kind: Language Runtime
 
 # Wordpress
