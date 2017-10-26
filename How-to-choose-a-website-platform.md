@@ -16,10 +16,10 @@ This article will only consider platforms which are open-source so that a web ap
 - Kind: CMS
 
 # Drupal
+- Backed by: community
 
 # Jekyll
-- Backed by: GitHub (Parker Moore, Tom Preston-Werner)
+- Backed by: **GitHub** (Parker Moore, Tom Preston-Werner)
 
 # Ruby-on-rails
-- Backed by: community
-- Top contributors: David Heinemeier Hansson, Jeremy Daer and Pratik from **BaseCamp**, Aaron Patterson, Joshua Peek from **GitHub**, Ryuta Kamizono from **Treasure Data** (Fluentd) Rafael França from **Shopify** and freelancer Xavier Noria.  
+- Backed by: community, including **BaseCamp** (David Heinemeier Hansson, Jeremy Daer and Pratik), **GitHub** (Aaron Patterson, Joshua Peek), **Treasure Data** - a Fluentd company (Ryuta Kamizono) and **Shopify** (Rafael França) and freelancer Xavier Noria.  
