@@ -7,7 +7,7 @@ This article will only consider platforms which are open-source so that a web ap
 
 # Ghost
 - Written with: Node.js
-- Backed by: TryGhost (Hannah Wolfe, Katharina Irrgang, John O'Nolan) and Ghost Foundation (Kevin Ansfield)
+- Backed by: **TryGhost** (Hannah Wolfe, Katharina Irrgang, John O'Nolan) and **Ghost Foundation** (Kevin Ansfield)
 - Kind: Blogging Platform.
 
 # Joomla
