@@ -1,5 +1,10 @@
 This article will only consider platforms which are open-source so that a web application can be deeply customized and scaled as a product grows.
 
+# Node.js
+- Written with: JavaScript, C++, V8
+- Backed by: **IBM** (Ben Noordhuis) and individual contributors (Rich Trott). Former contributors (Ryan Dahl - founder, Isaac Schlueter - **NPM**, Fedor Indutny)
+- Kind: Language Runtime
+
 # Wordpress
 - Written with: PHP
 - Backed by: **Automattic** (Andrew Nacin, Konstantin Obenland) and community.
