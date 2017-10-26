@@ -18,6 +18,7 @@ This article will only consider platforms which are open-source so that a web ap
 # Drupal
 
 # Jekyll
+- Backed by: GitHub (Parker Moore, Tom Preston-Werner)
 
 # Ruby-on-rails
 - Backed by: community
