@@ -6,6 +6,8 @@ This article will only consider platforms which are open-source so that a web ap
 Backed by: **Intel**, **Red Hat**, **Linaro**, **IBM**, **Samsung**, **SUSE**, **Google**, **AMD**, **Renesas**,  **Mellanox**
 
 ## FreeBSD
+Backed by: **Netflix** (Warner Losh, Gleb Smirnoff), **Ararat River Consulting** (John Baldwin), **Mellanox** (Konstantin Belousov), **iXSystems** (Alexander Motin), **Google** (Xin Li), **NetApp** (Marius Strobl), **Dell** (Bryan Drewery)
+
 ## Clang
 ## GCC
 ## Java
