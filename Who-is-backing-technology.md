@@ -1,7 +1,10 @@
 This article will only consider platforms which are open-source so that a web application can be deeply customized and scaled as a product grows.
 
 # Languages/Runtimes
+
 ## Linux
+Backed by: **Intel**, **Red Hat**, **Linaro**, **IBM**, **Samsung**, **SUSE**, **Google**, **AMD**, **Renesas**,  **Mellanox**
+
 ## FreeBSD
 ## Clang
 ## GCC
